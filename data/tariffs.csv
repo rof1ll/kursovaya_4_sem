@@ -1,0 +1,6 @@
+id,name,vehicleType,basePrice,pricePerKm,loadingPrice,active
+1,Легковой автомобиль,LIGHT_TOW_TRUCK,2500.0,80.0,700.0,true
+2,Кроссовер или микроавтобус,PLATFORM,3500.0,110.0,900.0,true
+3,Авто с заблокированными колесами,MANIPULATOR,5000.0,140.0,1500.0,true
+4,Грузовой автомобиль,HEAVY_DUTY,9000.0,230.0,2500.0,false
+5,Фура,HEAVY_DUTY,15000.0,350.0,6000.0,false

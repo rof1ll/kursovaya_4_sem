@@ -1,0 +1,5 @@
+id,plateNumber,model,type,capacityTons,status,baseLocation
+1,А123ВС77,ГАЗ Валдай Next,LIGHT_TOW_TRUCK,3.5,AVAILABLE,Северная база
+2,В456ОР77,Hyundai HD78,PLATFORM,4.5,BUSY,Центральная база
+3,М777КТ77,КамАЗ 4308,MANIPULATOR,6.0,AVAILABLE,Южная база
+4,Т900РА77,MAN TGM,HEAVY_DUTY,12.0,MAINTENANCE,Западная база
